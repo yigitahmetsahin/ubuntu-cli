@@ -1,0 +1,35 @@
+# Source files
+src/
+test/
+
+# Config files
+.eslintrc.js
+.prettierrc
+eslint.config.mjs
+nest-cli.json
+tsconfig.json
+tsconfig.build.json
+tsconfig.build.tsbuildinfo
+
+# Development files
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Git
+.git/
+.gitignore
+
+# CI/CD
+.github/
+
+# Other
+*.md
+!README.md
+.DS_Store
+.env*
+node_modules/
+

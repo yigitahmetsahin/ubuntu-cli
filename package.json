@@ -1,10 +1,41 @@
 {
   "name": "ubuntu-cli",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
-  "private": true,
-  "license": "UNLICENSED",
+  "description": "A powerful CLI tool for hardening and configuring Ubuntu servers with interactive prompts",
+  "author": "Yigit Ahmet Sahin <yigitahmetsahin@example.com>",
+  "private": false,
+  "license": "MIT",
+  "bin": {
+    "ucli": "./dist/main.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ubuntu",
+    "cli",
+    "server",
+    "security",
+    "hardening",
+    "ssh",
+    "firewall",
+    "ufw",
+    "fail2ban",
+    "netplan"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yigitahmetsahin/ubuntu-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yigitahmetsahin/ubuntu-cli/issues"
+  },
+  "homepage": "https://github.com/yigitahmetsahin/ubuntu-cli#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
@@ -17,7 +48,8 @@
     "test:watch": "jest --watch",
     "test:cov": "jest --coverage",
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
-    "test:e2e": "jest --config ./test/jest-e2e.json"
+    "test:e2e": "jest --config ./test/jest-e2e.json",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",
